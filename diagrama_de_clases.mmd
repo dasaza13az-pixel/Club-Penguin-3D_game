@@ -1,0 +1,14 @@
+classDiagram
+ class Entity { <<abstract>> +update() }
+ class Penguin { +coins +inventory +name +move() +setColor() }
+ class Coin { +collected +update() }
+ class World { +scene +camera +coins +addPenguin() +update() }
+ class HUDView { +setHandlers() +show() +coins() +msg() }
+ class GameController { +start() +chat() +custom() +shop() +bag() +game() +admin() }
+ Entity <|-- Penguin
+ Entity <|-- Coin
+ World o-- Penguin
+ World o-- Coin
+ GameController --> World
+ GameController --> Penguin
+ GameController --> HUDView
