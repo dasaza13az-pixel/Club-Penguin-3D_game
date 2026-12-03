@@ -1,1 +1,0 @@
-export class Entity{constructor(){if(new.target===Entity)throw Error("Entity es abstracta");}update(){throw Error("Implementa update()");}}
