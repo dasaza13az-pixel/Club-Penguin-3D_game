@@ -1,0 +1,1 @@
+import {World} from "./model/World.js";import {Penguin} from "./model/Penguin.js";import {GameController} from "./controller/GameController.js";import {HUDView} from "./view/HUDView.js";const world=new World(document.querySelector("#game"));const penguin=new Penguin();world.addPenguin(penguin);const view=new HUDView();new GameController(world,penguin,view).start();
